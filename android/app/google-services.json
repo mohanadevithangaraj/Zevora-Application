@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393645944116",
+    "project_id": "zevora-2b143",
+    "storage_bucket": "zevora-2b143.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393645944116:android:989fcd725bf5b711fbc961",
+        "android_client_info": {
+          "package_name": "com.example.fresh_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvUcKtth7bZTBwU_dovXuNZlRcsaWuB4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
